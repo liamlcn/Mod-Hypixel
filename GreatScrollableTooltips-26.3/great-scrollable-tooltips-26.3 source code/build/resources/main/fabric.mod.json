@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "great-scrollable-tooltips",
+  "version": "18.0.0-beta.1+fabric",
+  "name": "Great Scrollable Tooltips",
+  "description": "Allow scrolling of item tooltips in the inventory.",
+  "authors": [
+    "flowerinsnow"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/project/great-scrollable-tooltips",
+    "sources": "https://github.com/flowerinsnowdh/GreatScrollableTooltips",
+    "issues": "https://github.com/flowerinsnowdh/GreatScrollableTooltips/issues"
+  },
+  "license": "MPL-2.0",
+  "icon": "assets/great-scrollable-tooltips/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "cn.flowerinsnow.greatscrollabletooltips.GreatScrollableTooltips"
+    ]
+  },
+  "mixins": [
+    "great-scrollable-tooltips.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": ">=1.21.9 <=1.21.10",
+    "java": ">=21",
+    "fabric-api": ">=0.133.14"
+  },
+  "suggests": {
+    "modmenu": ">=16.0.0-rc.1"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.github_releases": "https://github.com/flowerinsnowdh/GreatScrollableTooltips/releases"
+      }
+    }
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/jackson-annotations-2.20.jar"
+    },
+    {
+      "file": "META-INF/jars/jackson-core-3.0.3.jar"
+    },
+    {
+      "file": "META-INF/jars/jackson-databind-3.0.3.jar"
+    },
+    {
+      "file": "META-INF/jars/jackson-dataformat-toml-3.0.3.jar"
+    }
+  ]
+}
