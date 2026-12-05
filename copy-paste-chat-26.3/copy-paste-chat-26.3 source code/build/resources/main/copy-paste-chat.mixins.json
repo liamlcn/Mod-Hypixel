@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "copypastechat.modid.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+    "ChatScreenMixin",
+    "ChatComponentAccessor"
+  	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
