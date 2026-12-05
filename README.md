@@ -1,5 +1,5 @@
 # Mod-Hypixel
-I'm taking some outdated mod for Hypixel Skyblock and updated them.
+I'm taking some outdated mod for Hypixel Skyblock and updated them + i create some mod.
 
 Current mod update : 
 - GreatScrollableTooltips by @flowerinsnowdh (testing in progress)
